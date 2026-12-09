@@ -70,7 +70,8 @@ const pt = {
     command: "projetos",
     title: "Ideias que viraram código.",
     description:
-      "Uma seleção do que venho construindo, entre soluções do dia a dia e novas possibilidades.",
+      "IA aplicada a jogos, organização financeira e simulação solar. Projetos pessoais que conectam curiosidade, dados e problemas reais.",
+    featured: "EM DESTAQUE",
     laboratory: "O laboratório continua no GitHub.",
     studies: "Estudos, trabalhos acadêmicos e outros experimentos.",
     repositories: "Explorar repositórios",
@@ -195,7 +196,8 @@ const en: typeof pt = {
     command: "projects",
     title: "Ideas turned into code.",
     description:
-      "A selection of what I've been building, from everyday solutions to new possibilities.",
+      "Applied AI for games, personal finance and solar simulation. Personal projects connecting curiosity, data and real problems.",
+    featured: "FEATURED PROJECT",
     laboratory: "The experiments continue on GitHub.",
     studies: "Studies, academic work and other experiments.",
     repositories: "Explore repositories",

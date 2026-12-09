@@ -10,7 +10,9 @@ export default function ProjectCard({
 }) {
   const { t } = useLanguage();
   return (
-    <li className="project-card">
+    <li
+      className={`project-card${project.featured ? " project-card-featured" : ""}`}
+    >
       <div className="project-image">
         <img
           src={project.image}
@@ -24,6 +26,9 @@ export default function ProjectCard({
         </span>
       </div>
       <div className="project-body">
+        {project.featured && (
+          <p className="project-featured-label">{t.projects.featured}</p>
+        )}
         <p className="eyebrow">{project.category}</p>
         <h3>{project.title}</h3>
         <p className="project-description">{project.description}</p>
