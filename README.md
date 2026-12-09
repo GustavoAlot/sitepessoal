@@ -61,6 +61,8 @@ No PowerShell com execução de scripts bloqueada, use `npm.cmd` no lugar de `np
 
 Os dados pessoais ficam separados da interface. Ao atualizar emprego ou formação, edite `profile.ts`; apresentação e disponibilidade em cada idioma ficam em `messages.ts`. Revise também os dois PDFs, que são arquivos independentes. O caminho antigo `public/assets/GustavoFernandezPTBR.pdf` foi atualizado para a versão atual em português para preservar downloads por links anteriores.
 
+A seção de projetos apresenta AloTactics, Alot of Cash e SPES. O AloTactics usa `featured: true` para abrir a grade em destaque, com descrição e galeria em PT/EN. Consulte [a manutenção dos projetos](docs/design.md#adicionar-ou-atualizar-projetos) para adicionar entradas, capturas e links e documentar o que cada demonstração pública oferece.
+
 ## Idiomas e currículos
 
 O seletor do cabeçalho troca navegação, conteúdo, projetos, mensagens do formulário e rótulos de acessibilidade. O atributo `lang` do documento, título e metadados descritivos acompanham a escolha. As âncoras permanecem iguais nos dois idiomas para preservar os links existentes.

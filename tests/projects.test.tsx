@@ -5,6 +5,59 @@ import { describe, expect, it } from "vitest";
 import Projects from "../src/sections/Projects";
 
 describe("project exploration", () => {
+  it.each([
+    {
+      language: "pt",
+      explore: "Explorar projeto AloTactics",
+      visit: "Visitar projeto",
+      documentation: "Ver documentação",
+      next: "Próxima",
+      mobile: "Página inicial do AloTactics no celular.",
+      demoBoundary:
+        /Ela não importa novos perfis nem gera novas respostas de IA/,
+    },
+    {
+      language: "en",
+      explore: "Explore project AloTactics",
+      visit: "Visit project",
+      documentation: "View documentation",
+      next: "Next",
+      mobile: "AloTactics homepage on mobile.",
+      demoBoundary:
+        /It does not import new profiles or generate new AI responses/,
+    },
+  ])(
+    "explores the AloTactics public demo and gallery in $language",
+    async (copy) => {
+      localStorage.setItem("portfolio:language", copy.language);
+      const user = userEvent.setup();
+      render(<Projects />, { wrapper: LanguageProvider });
+      await user.click(screen.getByRole("button", { name: copy.explore }));
+      const dialog = screen.getByRole("dialog", { name: "AloTactics" });
+      expect(within(dialog).getByText(copy.demoBoundary)).toBeInTheDocument();
+      expect(
+        within(dialog).getByRole("link", { name: copy.visit }),
+      ).toHaveAttribute("href", "https://alo-tatics-bay.vercel.app");
+      expect(
+        within(dialog).getByRole("link", { name: copy.documentation }),
+      ).toHaveAttribute("href", "https://github.com/GustavoAlot/AloTatics");
+      for (let index = 0; index < 2; index += 1) {
+        await user.click(
+          within(dialog).getByRole("button", { name: copy.next }),
+        );
+      }
+      expect(
+        within(dialog).getByRole("img", { name: copy.mobile }),
+      ).toHaveAttribute(
+        "src",
+        expect.stringContaining("alotactics-home-mobile.jpg"),
+      );
+      expect(
+        within(dialog).getByRole("button", { name: copy.next }),
+      ).toBeDisabled();
+    },
+  );
+
   it("shows the updated AOC screenshots and public demo boundary", async () => {
     const user = userEvent.setup();
     render(<Projects />, { wrapper: LanguageProvider });

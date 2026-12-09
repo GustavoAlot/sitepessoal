@@ -19,11 +19,98 @@ export type Project = {
   longDescription: string[];
   screenshots: ProjectScreenshot[];
   demoNote?: string;
+  featured?: boolean;
 };
 
 export function getProjects(language: Language): Project[] {
   const english = language === "en";
   return [
+    {
+      id: "alotactics",
+      title: "AloTactics",
+      featured: true,
+      category: english
+        ? "APPLIED AI / GAME ANALYTICS"
+        : "IA APLICADA / ANÁLISE DE JOGOS",
+      description: english
+        ? "From TFT matches to learning: a full stack platform combining statistics, a Gemini coach and knowledge retrieval with RAG."
+        : "Das partidas de TFT ao aprendizado: uma plataforma full stack que combina estatísticas, um coach com Gemini e recuperação de conhecimento com RAG.",
+      longDescription: english
+        ? [
+            "AloTactics grew out of my interest in Teamfight Tactics, statistics and AI engineering. The project organizes match history, final boards and performance metrics to support post-game learning, connecting a player's results to a historical reference sample.",
+            "The application pairs a Next.js and TypeScript frontend with a modular FastAPI backend. Python and SQL calculate the statistics; Gemini interprets the available evidence. In the private local application, the coach uses bounded read-only tools and RAG over curated knowledge, with validated responses, scoped sources and persisted execution metadata.",
+            "The public demo presents a reviewed, read-only snapshot: saved matches, precomputed reference statistics, recorded conversations and a saved Insight report. Its separate API does not initialize Riot or Gemini clients. Snapshot integrity checks, versioned migrations and automated frontend, API and architecture tests support the implementation.",
+          ]
+        : [
+            "O AloTactics nasceu do meu interesse por Teamfight Tactics, estatística e engenharia de IA. O projeto organiza histórico de partidas, tabuleiros finais e métricas de desempenho para apoiar o aprendizado após o jogo, conectando os resultados do jogador a uma amostra histórica de referência.",
+            "A aplicação combina um frontend Next.js e TypeScript com um backend modular em FastAPI. Python e SQL calculam as estatísticas; o Gemini interpreta as evidências disponíveis. Na aplicação local privada, o coach usa ferramentas de leitura com limites e RAG sobre conhecimento curado, com validação das respostas, fontes com escopo definido e registros de execução persistidos.",
+            "A demonstração pública apresenta um snapshot revisado e somente para leitura: partidas salvas, estatísticas de referência já calculadas, conversas gravadas e um relatório de Insight salvo. Sua API separada não inicializa clientes da Riot ou do Gemini. Verificações de integridade do snapshot, migrações versionadas e testes de frontend, API e arquitetura apoiam a implementação.",
+          ],
+      demoNote: english
+        ? "The public demo shows historical data and selected recorded answers. It does not import new profiles or generate new AI responses. The interface is in Brazilian Portuguese. The API may take about a minute to wake up after inactivity."
+        : "A demonstração pública exibe dados históricos e respostas gravadas selecionadas. Ela não importa novos perfis nem gera novas respostas de IA. A API pode levar cerca de um minuto para iniciar após um período sem uso.",
+      image: `${import.meta.env.BASE_URL}assets/projects/alotactics-home-desktop.jpg`,
+      screenshots: [
+        {
+          src: `${import.meta.env.BASE_URL}assets/projects/alotactics-home-desktop.jpg`,
+          caption: english
+            ? "AloTactics homepage, introducing post-game TFT analysis."
+            : "Página inicial do AloTactics, com a proposta de análise pós-partida de TFT.",
+          width: 1440,
+          height: 1000,
+        },
+        {
+          src: `${import.meta.env.BASE_URL}assets/projects/alotactics-coach-desktop.jpg`,
+          caption: english
+            ? "Coach conversation area with a selected recorded example, available for reading."
+            : "Área de conversa do Coach com um exemplo gravado selecionado, disponível para leitura.",
+          width: 1120,
+          height: 970,
+        },
+        {
+          src: `${import.meta.env.BASE_URL}assets/projects/alotactics-home-mobile.jpg`,
+          caption: english
+            ? "AloTactics homepage on mobile."
+            : "Página inicial do AloTactics no celular.",
+          width: 390,
+          height: 844,
+        },
+      ],
+      features: english
+        ? [
+            "Performance metrics, match history, filters and final-board details",
+            "Historical reference statistics for champions, items, builds and composition groups",
+            "Private Gemini coach with bounded tools and curated knowledge retrieval (RAG)",
+            "Structured Insights and selected recorded conversations in the public demo",
+            "Read-only public API and a reviewed snapshot with integrity validation",
+            "Automated frontend, API and architecture tests, plus offline AI evaluations",
+          ]
+        : [
+            "Métricas de desempenho, histórico, filtros e detalhes do tabuleiro final",
+            "Referência estatística histórica de campeões, itens, builds e grupos de composição",
+            "Coach privado com Gemini, ferramentas limitadas e recuperação de conhecimento (RAG)",
+            "Insights estruturados e conversas gravadas selecionadas na demonstração pública",
+            "API pública de leitura e snapshot revisado com validação de integridade",
+            "Testes de frontend, API e arquitetura, além de avaliações offline da IA",
+          ],
+      demo: "https://alo-tatics-bay.vercel.app",
+      repo: "https://github.com/GustavoAlot/AloTatics",
+      tech: [
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "React",
+        "Tailwind CSS",
+        "Gemini",
+        "RAG",
+        "SQLAlchemy",
+        "Alembic",
+        "SQLite",
+        "Vitest",
+        "pytest",
+      ],
+    },
     {
       id: "alot-of-cash",
       title: "Alot of Cash",
