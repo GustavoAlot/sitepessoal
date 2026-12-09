@@ -7,8 +7,8 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/gustavo-fernandez-375860235/",
   whatsapp: "https://wa.me/5567998158212",
   resumes: {
-    pt: `${import.meta.env.BASE_URL}assets/resumes/Gustavo_Fernandez_Full_Stack.pdf`,
-    en: `${import.meta.env.BASE_URL}assets/resumes/Gustavo_Fernandez_Full_Stack_EN.pdf`,
+    pt: `${import.meta.env.BASE_URL}assets/resumes/Gustavo_Fernandez_Full_Stack.pdf?v=5b4e8c45`,
+    en: `${import.meta.env.BASE_URL}assets/resumes/Gustavo_Fernandez_Full_Stack_EN.pdf?v=d7f1921f`,
   } satisfies Record<Language, string>,
   formEndpoint:
     import.meta.env.VITE_CONTACT_ENDPOINT?.trim() ||
@@ -22,7 +22,7 @@ export const experience = [
       pt: "Desenvolvedor Full Stack Júnior",
       en: "Junior Full Stack Developer",
     },
-    period: { pt: "Ago 2025 — nov 2026", en: "Aug 2025 — Nov 2026" },
+    period: { pt: "Ago 2025 — dez 2026", en: "Aug 2025 — Dec 2026" },
     summary: {
       pt: "Aplicações de saúde com React/TypeScript, Node.js e Java/Spring Boot. Integrações com IA, processamento assíncrono, AWS e testes.",
       en: "Healthcare applications with React/TypeScript, Node.js and Java/Spring Boot. AI integrations, background processing, AWS and testing.",

@@ -139,7 +139,7 @@ describe("bilingual portfolio", () => {
       "href",
       profile.linkedin,
     );
-    expect(screen.getByText("Ago 2025 — nov 2026")).toBeInTheDocument();
+    expect(screen.getByText("Ago 2025 — dez 2026")).toBeInTheDocument();
     expect(screen.getByText("2021 — dez 2025 · Concluído")).toBeInTheDocument();
   });
 });

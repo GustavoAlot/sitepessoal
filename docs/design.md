@@ -76,6 +76,8 @@ O seletor PT/EN expõe o estado com `aria-pressed`. A troca atualiza o idioma do
 
 `ResumeDownload` oferece os dois arquivos no início e no contato. O idioma escolhido para download não depende da tradução da página. São links de arquivo com nomes descritivos e indicação do idioma; o seletor fecha com Escape, clique externo ou escolha de arquivo. Os PDFs permanecem idênticos aos originais fornecidos.
 
+Os currículos foram substituídos em 9 de dezembro de 2026 pelos arquivos `Gustavo_Fernandez_pt-br.pdf` e `Gustavo_Fernandez_en.pdf` fornecidos pelo autor. Os caminhos públicos e os nomes de download existentes foram preservados; o alias `assets/GustavoFernandezPTBR.pdf` também recebe a versão atual em português. Em `profile.resumes`, o parâmetro `v` contém os oito primeiros caracteres do SHA-256 de cada PDF para atualizar o cache após a troca. Ao substituir os arquivos, atualize também esses parâmetros e confira que as cópias são idênticas aos originais.
+
 ## Verificação manual
 
 Antes de publicar uma alteração visual, confira:
