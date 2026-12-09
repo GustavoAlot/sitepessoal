@@ -3,4 +3,5 @@ dist/
 coverage/
 .npm-cache/
 .tmp/
+.github/modernize/.runtime/
 package-lock.json
