@@ -56,7 +56,7 @@ O formulário mantém os dados quando ocorre uma falha. A mensagem de confirmaç
 5. Monte os caminhos das imagens com `import.meta.env.BASE_URL`.
 6. Execute `npm run check` e confira a imagem e os detalhes no navegador.
 
-O campo opcional `featured` destaca um projeto com rótulo traduzido e um card que ocupa a largura da grade. Acima de 860 px, imagem e texto ficam lado a lado; em telas menores, voltam ao fluxo vertical. Posicione o destaque no início de `getProjects` para preservar a mesma ordem visual, de leitura e de navegação por teclado.
+O campo opcional `featured` destaca um projeto com rótulo traduzido e borda mais clara. Todos os cards seguem a mesma grade, com duas colunas em telas acima de 640 px e uma coluna em telas menores. A ordem em `getProjects` define a sequência visual, de leitura e de navegação por teclado.
 
 As capturas ficam em `screenshots`, com caminho, legenda traduzida e dimensões reais. A capa do card usa as dimensões da captura correspondente. A galeria utiliza controles manuais, sem troca automática de imagem, e um link traduzido para abrir a captura atual em tamanho original em outra aba. Isso permite ler prints de páginas completas sem aumentar a altura do diálogo. O AOC apresenta as capturas atualizadas de visão geral, investimentos e celular, extraídas do showcase do próprio projeto com dados fictícios. O texto diferencia a demonstração pública das integrações bancárias e Telegram reservadas ao ambiente pessoal.
 

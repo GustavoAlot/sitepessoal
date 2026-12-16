@@ -874,31 +874,7 @@
   letter-spacing: 0.06em;
 }
 .project-card-featured {
-  grid-column: 1 / -1;
   border-color: #536349;
-}
-@media (min-width: 861px) {
-  .project-card-featured {
-    display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  }
-  .project-card-featured .project-image {
-    padding: 24px;
-    aspect-ratio: auto;
-    display: flex;
-    align-items: center;
-  }
-  .project-card-featured .project-image img {
-    height: auto;
-    object-fit: contain;
-  }
-  .project-card-featured .project-body {
-    padding: 30px 30px 0;
-    border-left: 1px solid var(--border);
-  }
-  .project-card-featured .project-body h3 {
-    font-size: 3rem;
-  }
 }
 .github-strip {
   display: flex;
