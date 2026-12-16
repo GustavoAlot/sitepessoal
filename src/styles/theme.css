@@ -331,9 +331,26 @@
   max-height: 480px;
 }
 .project-gallery figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
   margin-top: 9px;
   color: var(--muted);
   font-size: 0.8125rem;
+}
+.project-gallery figcaption > span {
+  flex: 1 1 260px;
+}
+.project-gallery figcaption > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--green);
+  font-size: 0.875rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .gallery-controls {
   display: flex;

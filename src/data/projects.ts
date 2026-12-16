@@ -26,6 +26,100 @@ export function getProjects(language: Language): Project[] {
   const english = language === "en";
   return [
     {
+      id: "musicalot",
+      title: "Musicalot",
+      featured: true,
+      category: english
+        ? "PYTHON / MUSIC PLATFORM INTEGRATIONS"
+        : "PYTHON / INTEGRAÇÕES MUSICAIS",
+      description: english
+        ? "Take your playlists from Spotify to YouTube Music, with track matching review, confirmation before creation and saved progress to continue later."
+        : "Leve suas playlists do Spotify para o YouTube Music, com revisão das músicas, confirmação antes de criar e progresso salvo para continuar depois.",
+      longDescription: english
+        ? [
+            "Musicalot grew out of a personal need: switching music platforms without rebuilding playlists track by track. An older prototype evolved into an application where users paste a public Spotify playlist link, review matches on YouTube Music and confirm the creation of a private playlist.",
+            "Python and FastAPI serve an HTML, CSS and JavaScript interface with no frontend build step. Google OAuth 2.0 with PKCE connects each user's account; history and files are separated by user. Persistence uses SQLite locally and PostgreSQL in the hosted version, deployed with Docker on Render and Supabase.",
+            "Matching is heuristic: users can inspect uncertain results, choose another version or skip a track. The application includes pause and resume controls, saved progress when quotas run out, CSV/JSON export and file import. pytest and native Node.js tests with happy-dom cover the backend and interface.",
+          ]
+        : [
+            "O Musicalot nasceu de uma necessidade pessoal: trocar de plataforma de música sem reconstruir as playlists faixa por faixa. Um protótipo antigo evoluiu para uma aplicação em que a pessoa cola o link de uma playlist pública do Spotify, revisa as correspondências no YouTube Music e confirma a criação de uma playlist privada.",
+            "Python e FastAPI servem uma interface em HTML, CSS e JavaScript, sem etapa de build no frontend. O Google OAuth 2.0 com PKCE conecta a conta de cada pessoa; histórico e arquivos ficam separados por usuário. A persistência usa SQLite localmente e PostgreSQL na versão hospedada, publicada com Docker no Render e Supabase.",
+            "A correspondência entre catálogos é uma heurística: é possível conferir resultados duvidosos, escolher outra versão ou pular uma faixa. A aplicação inclui controles de pausa e retomada, progresso salvo quando a cota acaba, exportação em CSV/JSON e importação de arquivos. pytest e testes nativos do Node.js com happy-dom cobrem backend e interface.",
+          ],
+      demoNote: english
+        ? "Screenshots show the real interface with fictional data in an isolated environment. Google sign-in on the hosted site is currently limited to registered test users. Authorized transfers use the user's real account and create private playlists; API quotas may pause an operation for manual continuation later."
+        : "Os prints mostram a interface real com dados fictícios em um ambiente isolado. No site hospedado, o login Google ainda está restrito às contas cadastradas como usuários de teste. As transferências autorizadas usam a conta real e criam playlists privadas; cotas das APIs podem pausar a operação para retomada manual depois.",
+      image: `${import.meta.env.BASE_URL}assets/projects/musicalot-landing-desktop.png`,
+      screenshots: [
+        {
+          src: `${import.meta.env.BASE_URL}assets/projects/musicalot-landing-desktop.png`,
+          caption: english
+            ? "Musicalot homepage and Google sign-in screen."
+            : "Página inicial do Musicalot e entrada com Google.",
+          width: 1440,
+          height: 1100,
+        },
+        {
+          src: `${import.meta.env.BASE_URL}assets/projects/musicalot-workspace-desktop.png`,
+          caption: english
+            ? "Transfer workspace and history with fictional demonstration data."
+            : "Área de transferência e histórico com dados fictícios de demonstração.",
+          width: 1440,
+          height: 1715,
+        },
+        {
+          src: `${import.meta.env.BASE_URL}assets/projects/musicalot-review-desktop.png`,
+          caption: english
+            ? "Track review with filters and alternative versions, using fictional data."
+            : "Revisão das músicas com filtros e versões alternativas, usando dados fictícios.",
+          width: 1144,
+          height: 1400,
+        },
+        {
+          src: `${import.meta.env.BASE_URL}assets/projects/musicalot-review-mobile.png`,
+          caption: english
+            ? "Track review on mobile, with fictional data and the missing tracks filter."
+            : "Revisão no celular, com dados fictícios e filtro de músicas não encontradas.",
+          width: 712,
+          height: 2788,
+        },
+      ],
+      features: english
+        ? [
+            "Public Spotify playlist extraction and YouTube Music search",
+            "Track review with filters, alternative versions and skip controls",
+            "Explicit confirmation before creating a private playlist",
+            "Saved progress, pause controls and manual continuation after quota renewal",
+            "CSV/JSON export, file import and per-user history",
+            "Google OAuth with PKCE, local or hosted persistence and automated tests",
+          ]
+        : [
+            "Extração de playlists públicas do Spotify e busca no YouTube Music",
+            "Revisão por faixa com filtros, versões alternativas e opção de pular",
+            "Confirmação explícita antes de criar uma playlist privada",
+            "Progresso salvo, pausa e continuação manual após a renovação da cota",
+            "Exportação CSV/JSON, importação de arquivos e histórico por usuário",
+            "Google OAuth com PKCE, persistência local ou hospedada e testes automatizados",
+          ],
+      demo: "https://musicalot.onrender.com",
+      repo: "https://github.com/GustavoAlot/musicalot-public",
+      tech: [
+        "Python",
+        "FastAPI",
+        "JavaScript",
+        "PostgreSQL",
+        "SQLite",
+        "Google OAuth 2.0",
+        "YouTube Data API",
+        "ytmusicapi",
+        "SpotifyScraper",
+        "Docker",
+        "Supabase",
+        "pytest",
+        "happy-dom",
+      ],
+    },
+    {
       id: "alotactics",
       title: "AloTactics",
       featured: true,
