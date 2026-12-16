@@ -25,7 +25,12 @@ export default function ProjectGallery({
           width={screenshot.width}
           height={screenshot.height}
         />
-        <figcaption>{screenshot.caption}</figcaption>
+        <figcaption>
+          <span>{screenshot.caption}</span>
+          <a href={screenshot.src} target="_blank" rel="noopener noreferrer">
+            {t.projects.fullSize}
+          </a>
+        </figcaption>
       </figure>
       {screenshots.length > 1 && (
         <div className="gallery-controls">

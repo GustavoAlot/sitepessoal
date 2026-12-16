@@ -9,6 +9,7 @@ export default function ProjectCard({
   onMore: (project: Project) => void;
 }) {
   const { t } = useLanguage();
+  const cover = project.screenshots.find(({ src }) => src === project.image);
   return (
     <li
       className={`project-card${project.featured ? " project-card-featured" : ""}`}
@@ -18,8 +19,8 @@ export default function ProjectCard({
           src={project.image}
           alt={`${t.projects.interface} ${project.title}`}
           loading="lazy"
-          width="1440"
-          height="1000"
+          width={cover?.width ?? 1440}
+          height={cover?.height ?? 1000}
         />
         <span className="image-label" aria-hidden="true">
           {project.id.toUpperCase()}.PROJECT

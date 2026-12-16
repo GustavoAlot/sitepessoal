@@ -17,7 +17,7 @@ Os tokens estão no início de `src/styles/theme.css`. Os estilos seguem a ordem
 
 1. **Início:** nome, especialidade, apresentação, currículo, projetos e disponibilidade.
 2. **Trajetória:** contexto pessoal, formação, experiências e tecnologias.
-3. **Projetos:** AloTactics em destaque, seguido por Alot of Cash e SPES, com capturas reais e detalhes. O GitHub aparece como acesso aos demais trabalhos.
+3. **Projetos:** Musicalot e AloTactics em destaque, seguidos por Alot of Cash e SPES, com capturas reais e detalhes. O GitHub aparece como acesso aos demais trabalhos.
 4. **Contato:** disponibilidade, canais diretos e formulário.
 
 As âncoras originais `#sobre`, `#resumo`, `#projetos` e `#contato` foram preservadas. Os links são nativos: funcionam com URL, histórico, teclado e abertura em nova aba. O observador da navegação é criado uma vez e acompanha a passagem das seções.
@@ -58,7 +58,9 @@ O formulário mantém os dados quando ocorre uma falha. A mensagem de confirmaç
 
 O campo opcional `featured` destaca um projeto com rótulo traduzido e um card que ocupa a largura da grade. Acima de 860 px, imagem e texto ficam lado a lado; em telas menores, voltam ao fluxo vertical. Posicione o destaque no início de `getProjects` para preservar a mesma ordem visual, de leitura e de navegação por teclado.
 
-As capturas ficam em `screenshots`, com caminho, legenda traduzida e dimensões reais. A galeria utiliza controles manuais, sem troca automática de imagem. O AOC apresenta as capturas atualizadas de visão geral, investimentos e celular, extraídas do showcase do próprio projeto com dados fictícios. O texto diferencia a demonstração pública das integrações bancárias e Telegram reservadas ao ambiente pessoal.
+As capturas ficam em `screenshots`, com caminho, legenda traduzida e dimensões reais. A capa do card usa as dimensões da captura correspondente. A galeria utiliza controles manuais, sem troca automática de imagem, e um link traduzido para abrir a captura atual em tamanho original em outra aba. Isso permite ler prints de páginas completas sem aumentar a altura do diálogo. O AOC apresenta as capturas atualizadas de visão geral, investimentos e celular, extraídas do showcase do próprio projeto com dados fictícios. O texto diferencia a demonstração pública das integrações bancárias e Telegram reservadas ao ambiente pessoal.
+
+O Musicalot utiliza quatro PNGs originais de `musicalot-public/assets/showcase`, sem recorte ou alteração: entrada desktop (1440 × 1100), transferência e histórico (1440 × 1715), revisão desktop (1144 × 1400) e revisão mobile (712 × 2788). As imagens foram geradas pelo próprio projeto com Playwright em um ambiente isolado e dados fictícios; a captura mobile tem densidade 2. As cópias ficam em `public/assets/projects/musicalot-*.png`. A descrição e as legendas em PT/EN seguem o README público e `docs/SHOWCASE.md`: Spotify para YouTube Music, revisão e confirmação antes de criar, progresso salvo, importação/exportação CSV/JSON e contas separadas. O aviso da demonstração informa a restrição atual do Google OAuth às contas de teste e os limites de cota. O site aponta para `https://musicalot.onrender.com` e o repositório para `GustavoAlot/musicalot-public`.
 
 O SPES utiliza capturas reais da versão publicada no endereço informado pelo autor: página inicial desktop, calculadora e página inicial mobile. As imagens têm dimensões de 1440 × 1000 e 390 × 844 pixels, com legendas em português e inglês. Ao atualizar a demonstração, revise o campo `demo` e as três capturas em `public/assets/projects/spes-*.jpg`.
 

@@ -75,6 +75,14 @@ describe("project exploration", () => {
       "src",
       expect.stringContaining("aoc-overview-desktop.jpg"),
     );
+    expect(
+      screen.getByRole("link", { name: "Ampliar captura (nova aba)" }),
+    ).toHaveAttribute(
+      "href",
+      screen
+        .getByRole("img", { name: /Visão geral mensal/ })
+        .getAttribute("src"),
+    );
     await user.click(screen.getByRole("button", { name: "Próxima" }));
     expect(
       screen.getByRole("img", {
@@ -83,6 +91,16 @@ describe("project exploration", () => {
     ).toHaveAttribute(
       "src",
       expect.stringContaining("aoc-investments-desktop.jpg"),
+    );
+    expect(
+      screen.getByRole("link", { name: "Ampliar captura (nova aba)" }),
+    ).toHaveAttribute(
+      "href",
+      screen
+        .getByRole("img", {
+          name: "Carteira de investimentos em modo sandbox.",
+        })
+        .getAttribute("src"),
     );
     expect(screen.getByRole("status")).toHaveTextContent("Captura 2 de 3");
     await user.click(screen.getByRole("button", { name: "Próxima" }));
@@ -114,7 +132,7 @@ describe("project exploration", () => {
       "href",
       "https://github.com/GustavoAlot/AOC_monitoramento_financeiro",
     );
-    expect(within(dialog).getAllByRole("link")).toHaveLength(2);
+    expect(within(dialog).getAllByRole("link")).toHaveLength(3);
     expect(document.body.style.overflow).toBe("hidden");
     await user.click(screen.getByRole("button", { name: "Fechar detalhes" }));
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();

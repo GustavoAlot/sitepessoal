@@ -70,7 +70,7 @@ const pt = {
     command: "projetos",
     title: "Ideias que viraram código.",
     description:
-      "IA aplicada a jogos, organização financeira e simulação solar. Projetos pessoais que conectam curiosidade, dados e problemas reais.",
+      "Playlists, IA aplicada a jogos, organização financeira e simulação solar. Projetos pessoais que conectam curiosidade, dados e problemas reais.",
     featured: "EM DESTAQUE",
     laboratory: "O laboratório continua no GitHub.",
     studies: "Estudos, trabalhos acadêmicos e outros experimentos.",
@@ -87,6 +87,7 @@ const pt = {
     previous: "Anterior",
     next: "Próxima",
     gallery: "Capturas do projeto",
+    fullSize: "Ampliar captura (nova aba)",
     screenshot: "Captura",
     of: "de",
     publicDemo: "DEMONSTRAÇÃO PÚBLICA",
@@ -196,7 +197,7 @@ const en: typeof pt = {
     command: "projects",
     title: "Ideas turned into code.",
     description:
-      "Applied AI for games, personal finance and solar simulation. Personal projects connecting curiosity, data and real problems.",
+      "Playlists, applied AI for games, personal finance and solar simulation. Personal projects connecting curiosity, data and real problems.",
     featured: "FEATURED PROJECT",
     laboratory: "The experiments continue on GitHub.",
     studies: "Studies, academic work and other experiments.",
@@ -213,6 +214,7 @@ const en: typeof pt = {
     previous: "Previous",
     next: "Next",
     gallery: "Project screenshots",
+    fullSize: "Enlarge screenshot (new tab)",
     screenshot: "Screenshot",
     of: "of",
     publicDemo: "PUBLIC DEMO",
