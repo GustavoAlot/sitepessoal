@@ -7,8 +7,8 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/gustavo-fernandez-375860235/",
   whatsapp: "https://wa.me/5567998158212",
   resumes: {
-    pt: `${import.meta.env.BASE_URL}assets/resumes/Gustavo_Fernandez_Full_Stack.pdf?v=5b4e8c45`,
-    en: `${import.meta.env.BASE_URL}assets/resumes/Gustavo_Fernandez_Full_Stack_EN.pdf?v=d7f1921f`,
+    pt: `${import.meta.env.BASE_URL}assets/resumes/Gustavo_Fernandez_Full_Stack.pdf?v=0203009a`,
+    en: `${import.meta.env.BASE_URL}assets/resumes/Gustavo_Fernandez_Full_Stack_EN.pdf?v=104fc5c2`,
   } satisfies Record<Language, string>,
   formEndpoint:
     import.meta.env.VITE_CONTACT_ENDPOINT?.trim() ||
